@@ -1,18 +1,30 @@
 [
-{
-    "nome":"Minha 1° imersão  Alura",
-    "descrição": " Estou Curtindo essa imersão do html",
-    "ano": 2025,
-    "link": "https://alura.com.br/"
-     },
-     
- {
-     "nome":"Minha 2° imersão  Alura",
-    "descrição": " Estou Curtindo essa imersão do css",
-    "ano": 2025,
-    "link": "https://alura.com.br/"
-}
+  {
+    "aluno": "™Samurai do Ti®  - imersão Alura",
+    "nome": "Transformers",
+    "descricao": "Durante anos os Autobots e os Decepticons duelaram em Cybertron, seu planeta natal.",
+    "ano": 2007,
+    "link": "https://www.adorocinema.com/filmes/filme-60502/"
+  },
+  {
+    "aluno": "™Samurai do Ti®  imersão Alura",
+    "nome": "Transformers: O Lado Oculto da Lua",
+    "descricao": "Os Autobots, liderados por Optimus Prime, participam de missões secretas ao lado dos humanos.",
+    "ano": 2011,
+    "link": "https://www.adorocinema.com/filmes/filme-144795/"
+  },
+  {
+    "aluno": "™Samurai do Ti®  - imersão Alura",
+    "nome": "Transformers: Vingança dos Derrotados",
+    "descricao": "Dois anos após a batalha entre Autobots e Decepticons, Sam Witwicky enfrenta a ida para a faculdade.",
+    "ano": 2009,
+    "link": "https://www.adorocinema.com/filmes/filme-144795/"
+  },
+  {
+    "aluno": "™Samurai do Ti®  - imersão Alura",
+    "nome": "Transformers: A Era da Extinção",
+    "descricao": "Após o confronto em Chicago, os Autobots passam a ser caçados pelos humanos.",
+    "ano": 2014,
+    "link": "https://www.adorocinema.com/filmes/filme-195228/"
+  }
 ]
-
-
-    

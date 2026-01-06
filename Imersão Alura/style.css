@@ -1,5 +1,5 @@
-:root {
-    --primary-color: #8ab4f8; /* Cor primária (azul claro) */
+m:root {
+    --priary-color: #8ab4f8; /* Cor primária (azul claro) */
     --secondary-color: #e8eaed; /* Cor secundária (cinza claro) */
     --tertiary-color: #9aa0a6; /* Cor terciária (cinza médio) */
     --bg-color: #202124; /* Cor de fundo (cinza escuro) */
@@ -61,7 +61,7 @@ div input:focus {
     padding: 1rem 2rem; /* Espaçamento interno */
     border-radius: 1rem; /* Arredonda as bordas */
     border: none; /* Remove a borda padrão */
-    cursor: pointer; /* Muda o cursor para uma mão ao passar por cima */
+    cursor:pointer; /* Muda o cursor para uma mão ao passar por cima */
     font-family: inherit; /* Herda a família da fonte */
     font-weight: 500; /* Peso da fonte */
     font-size: 1rem; /* Tamanho da fonte */
@@ -79,7 +79,7 @@ div input:focus {
 }
 
 #botao-busca:active {
-    transform: scale(0.98); /* Efeito de clique (diminui o tamanho) */
+    transform: scale(0.25)/*efeitoclique (diminui o tamanho) */
 }
 
 main {
